@@ -1,0 +1,68 @@
+cff-version: 1.2.0
+title: "LEGO 2.0: A Unified Agentic Platform for Digital Chip Design and Optimization"
+type: software
+abstract: >-
+  LEGO 2.0 is a unified agentic platform for digital chip design and
+  optimization. It coordinates reusable circuit skills across the full flow,
+  supports cross-case agent memory, and validates EDA-tool execution.
+version: "1.0.0"
+date-released: 2026-08-12
+repository-code: "https://github.com/loujc/LEGO"
+license: AGPL-3.0
+doi: "10.1145/3831252.3834222"
+url: "https://github.com/loujc/LEGO"
+authors:
+  - family-names: Lou
+    given-names: Jincheng
+  - family-names: Xu
+    given-names: Ruohan
+  - family-names: Ma
+    given-names: Jiecheng
+  - family-names: Wu
+    given-names: Boyang
+  - family-names: Ji
+    given-names: Yuhao
+  - family-names: Zhao
+    given-names: Chunyuan
+  - family-names: Qu
+    given-names: Xinyu
+  - family-names: Zhao
+    given-names: Yuxiang
+  - family-names: Tao
+    given-names: Runzhe
+  - family-names: Yu
+    given-names: Bei
+  - family-names: Di
+    given-names: Zhixiong
+  - family-names: Lin
+    given-names: Yibo
+preferred-citation:
+  type: article
+  title: "LEGO 2.0: A Unified Agentic Platform for Digital Chip Design and Optimization"
+  authors:
+    - family-names: Lou
+      given-names: Jincheng
+    - family-names: Xu
+      given-names: Ruohan
+    - family-names: Ma
+      given-names: Jiecheng
+    - family-names: Wu
+      given-names: Boyang
+    - family-names: Ji
+      given-names: Yuhao
+    - family-names: Zhao
+      given-names: Chunyuan
+    - family-names: Qu
+      given-names: Xinyu
+    - family-names: Zhao
+      given-names: Yuxiang
+    - family-names: Tao
+      given-names: Runzhe
+    - family-names: Yu
+      given-names: Bei
+    - family-names: Di
+      given-names: Zhixiong
+    - family-names: Lin
+      given-names: Yibo
+  year: 2026
+  doi: "10.1145/3831252.3834222"
